@@ -1,0 +1,2 @@
+Di praktikum pertemuan 5 ini, fokus utamanya adalah live code lanjutan untuk proyek individu sistem servis kendaraan bengkel yang menggabungkan materi pertemuan sebelumnya mulai dari tipe data, variabel, ekspresi, control statement, sampai function dan parameter.
+Di pertemuan ini juga ada challenge pengembangan untuk proyek bengkel ini berupa penambahan fitur status member pelanggan, di mana kalau pelanggan tercatat sebagai member maka akan dapat potongan harga 10% dari total biaya servis.
