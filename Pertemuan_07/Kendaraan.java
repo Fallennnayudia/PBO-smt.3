@@ -11,32 +11,16 @@ public class Kendaraan {
         this.member = member;
     }
 
-    public void setPlat(String plat) {
-        this.plat = plat;
-    }
-
     public String getPlat() {
         return plat;
-    }
-
-    public void setMerk(String merk) {
-        this.merk = merk;
     }
 
     public String getMerk() {
         return merk;
     }
 
-    public void setPemilik(String pemilik) {
-        this.pemilik = pemilik;
-    }
-
     public String getPemilik() {
         return pemilik;
-    }
-
-    public void setMember(boolean member) {
-        this.member = member;
     }
 
     public boolean getMember() {

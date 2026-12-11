@@ -53,10 +53,11 @@ public class Mahasiswa {
     public double getNilaiUAS() {
         return nilaiUAS;
     }
-    public double hitung nilaiakhir(){
+    public double nilaiakhir(){
         return(this.nilaiTugas * 0.30) + (this.nilaiUTS * 0.30) + (this.nilaiUAS * 0.40);
     }
     public String tentukanStatus(){
+        return nama;
         }
     }
 
